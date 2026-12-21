@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trabajo escolar sobre un podcast.">
+  <meta name="theme-color" content="#0a0a12">
+  <title>Mi Podcast | Trabajo escolar</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="preload" as="image" href="assets/zapatos de nike.png">
+</head>
+
+<body>
+
+  <!-- Cabecera -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Mi Podcast - Inicio">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Mi Podcast
+      </a>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#reproductor">Reproductor</a></li>
+          <li><a href="#sobre">Sobre el podcast</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Portada y presentación -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+
+        <figure class="hero-cover">
+          <img src="assets/zapatos de nike.png"
+               alt="Portada del podcast"
+               width="520" height="520"
+               loading="eager"
+               decoding="async">
+        </figure>
+
+        <div class="hero-content">
+          <p class="eyebrow">Trabajo escolar · Podcast</p>
+          <h1 id="hero-title">Mi Podcast</h1>
+          <p class="lead">
+            Este es mi podcast para el trabajo de clase. Aquí hablo de
+            distintas cosas de forma sencilla y cercana. Espero que te guste.
+          </p>
+          <p class="tagline">
+            “Una voz, una historia, un rato para escuchar.”
+          </p>
+
+          <a href="#reproductor" class="btn-primary">Escuchar ahora</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Reproductor -->
+    <section id="reproductor" class="player-section" aria-labelledby="player-title">
+      <div class="container">
+
+        <header class="section-head">
+          <h2 id="player-title">Reproductor</h2>
+          <p>Aquí puedes escuchar el episodio completo.</p>
+        </header>
+
+        <div class="player-card">
+          <video class="player-media"
+                 controls
+                 preload="metadata"
+                 playsinline
+                 width="100%"
+                 poster="assets/zapatos de nike.png">
+            <source src="assets/mi_podcast_en_video.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este archivo.
+            Puedes <a href="assets/mi_podcast_en_video.mp4">descargarlo aquí</a>.
+          </video>
+
+          <div class="player-info">
+            <h3>Episodio 1 · Presentación</h3>
+            <p>Dale al play para escucharlo.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Información del podcast -->
+    <section id="sobre" class="about-section" aria-labelledby="about-title">
+      <div class="container">
+
+        <header class="section-head">
+          <h2 id="about-title">Sobre el podcast</h2>
+          <p>Un poco de información sobre este trabajo.</p>
+        </header>
+
+        <div class="about-grid">
+
+          <article class="info-card">
+            <h3>Presentación</h3>
+            <p>
+              Hice este podcast para el trabajo de clase. La idea era practicar
+              cómo hablar en voz alta, editar el audio y montar una página web
+              sencilla. En cada episodio hablo de un tema diferente.
+            </p>
+          </article>
+
+          <article class="info-card info-card--accent">
+            <h3>Gracias por escucharlo</h3>
+            <p>
+              Gracias por escuchar mi podcast. Me ha llevado tiempo hacerlo
+              y me hace ilusión que lo escuches.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Proyecto realizado para un trabajo escolar.</p>
+      <p class="footer-small">&copy; 2025 Mi Podcast</p>
+    </div>
+  </footer>
+
+</body>
+</html>
